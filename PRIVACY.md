@@ -1,6 +1,6 @@
 # Privacy notice — Kristianstad Freeworld
 
-Release 0.10.1. Reviewed 29 November 2026.
+Release 0.11.0. Reviewed 29 November 2026.
 
 ## Project and contact
 Developed by Miraj Ghimire. The game is an independent browser-based exploration project. Before public deployment, the repository owner should provide a working private contact address for privacy and rights requests here and in the in-game notice. Until then, the repository owner can be contacted through their GitHub profile if a contact method is provided. Do not post personal data in public issues.
@@ -10,8 +10,9 @@ The game does not require accounts, device location permission, payment informat
 
 Offline exploration generates fictional streets locally. It does not send map queries. If you choose live maps, your browser sends a fixed map-area query centered on Kristianstad to https://overpass-api.de/api/interpreter and, on failure, https://overpass.private.coffee/api/interpreter. This is used to retrieve roads, buildings, parks and waterways. The query contains no player position, device location or account identifiers. The services receive your IP address and normal HTTP connection information. Requests omit credentials and referrers; map responses are processed in memory rather than saved by the game. Your browser and providers may apply their own caching and retention practices. Live maps are optional and can be avoided by leaving Offline town selected.
 
-The project has no application backend or project-operated database. Hosting necessarily involves network requests. GitHub Pages logs and stores visitor IP addresses for security. GitHub and map providers determine their own applicable processing, retention and international transfers; this project cannot promise that those providers keep no logs. See their notices for further details. External links are voluntary and subject to the destination's policies.
+The project has no application backend or project-operated database. Hosting necessarily involves network requests. The project can be hosted on Netlify or GitHub Pages. Hosting providers may process connection information such as IP addresses. The actual host and map providers determine their own applicable processing, retention and international transfers; this project cannot promise that those providers keep no logs. See their notices for further details. External links are voluntary and subject to the destination's policies.
 
+- Netlify: https://www.netlify.com/privacy/
 - GitHub: https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement
 - GitHub Pages: https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages
 - Overpass public service information: https://wiki.openstreetmap.org/wiki/Overpass_API

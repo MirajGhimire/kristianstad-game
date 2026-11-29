@@ -98,3 +98,14 @@ Auto graphics quality (default) starts at Balanced, lowers quality below 43 meas
 ## 0.10.1 — publication review
 
 See [privacy notice](PRIVACY.md), [disclaimer](DISCLAIMER.md), [copyright and permissions](COPYRIGHT.md), [third-party notices](THIRD_PARTY_NOTICES.md) and [pre-publication checklist](RELEASE_CHECKLIST.md). These supersede older privacy and settings-persistence descriptions above. Preferences now remain in memory only, reset on reload and are not written to local storage. Offline maps remain the default. Live map attribution is clickable. The build copies the actual installed Three.js license and project notices into `dist`; CI runs tests before deployment. No new open-source project license was selected. Add a private maintainer contact before deploying. This is a preliminary source review, not a legal or security audit. Full dependency installation and browser verification remain necessary.
+
+## 0.11.0 — Nordic visual and performance upgrade
+
+- Original locally generated surface maps for asphalt, grass, masonry, plaster, roof tiles and paving; new facade bands, foundations and window crossbars.
+- Spatially chunked instancing for trees, lights and facade details; distant trim is hidden based on graphics quality, while core buildings and collisions are retained.
+- Rounded car shell, clearcoat paint and merged rigid car geometry; original driving, steering and animated wheels retained.
+- Higher desktop pixel-density limits, explicit framebuffer pixel budgets, desktop multisampling and adaptive resolution below Low for slower hardware. Auto retains its anti-oscillation shadow tier ceiling.
+- Refined sky, distance haze and water ripples; no new external assets or runtime services.
+- Netlify configuration included; build with Node 22, `npm run build`, output `dist`. Upload all folders and files, not just individual root files.
+- Validation: 21 numerical tests and TypeScript transpilation syntax checks passed using locally available TypeScript. Locked npm dependencies were not available in the local cache; full type checking, production build, visual verification and FPS benchmarking are outstanding. No claim of zero lag or photorealism.
+- Before public deployment, provide a working maintainer contact in the privacy notice and in-game dialog, and confirm the actual host's privacy practices.
