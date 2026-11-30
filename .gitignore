@@ -12,3 +12,4 @@ __pycache__/
 *.pfx
 *.log
 .DS_Store
+test-results/

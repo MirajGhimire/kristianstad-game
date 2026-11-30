@@ -5,15 +5,17 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
-    "build": "tsc --noEmit && vite build && node scripts/publish-notices.cjs",
+    "build": "tsc --noEmit && vite build --configLoader native && node scripts/publish-notices.cjs && node scripts/offline.cjs",
     "preview": "vite preview",
-    "test": "node tests/simulation.cjs"
+    "test": "node tests/simulation.cjs",
+    "test:browser": "node tests/browser.mjs"
   },
   "dependencies": {
     "three": "^0.187.0"
   },
   "devDependencies": {
     "@types/three": "^0.187.0",
+    "playwright-core": "1.58.2",
     "typescript": "~5.9.3",
     "vite": "^7.2.0"
   },

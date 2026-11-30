@@ -86,3 +86,8 @@ The table below records license metadata from the supplied lockfile, not a subst
 | `tinyglobby` | 0.2.17 | MIT |
 | `typescript` | 5.9.3 | Apache-2.0 |
 | `vite` | 7.3.8 | MIT |
+
+Naturum Vattenriket uses the published WGS 84 visitor coordinate (56.02809, 14.14560). Source: [Naturum Vattenriket visitor brochure](https://vattenriket.kristianstad.se/wp-content/uploads/2012/02/naturum_skane_uppslag.pdf). Only the numeric location is used.
+The offline visitor centre is an original procedural interpretation. Its piled foundation, timber cladding, upper floor and roof terrace draw on descriptions from the [visitor centre](https://vattenriket.kristianstad.se/naturum/) and [construction project](https://vattenriket.kristianstad.se/naturumbygget/). Its dimensions and outline are illustrative.
+
+The station pin uses the [station operator's visitor coordinates](https://www.jernhusen.se/hitta-din-station/kristianstad-centralstation/karta-over-stationsomradet/). The local projection is centred on the [published Stora Torg visitor point](https://trippa.se/stora-torg). The theatre pin follows the [Wikimedia Commons location](https://commons.wikimedia.org/wiki/Category:Kristianstads_teater). The original offline theatre interprets the pale curved frontage and large windows depicted in [Visit Kristianstad’s city guide](https://visitkristianstad.se/download/18.5f93da08196f6c8b46e1155/1747916834558/rivkarta_krstd_2023_se_webb.pdf). No reference photographs or guide artwork are bundled.

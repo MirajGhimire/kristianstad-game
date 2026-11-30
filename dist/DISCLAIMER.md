@@ -1,0 +1,3 @@
+# Project disclaimer
+
+Kristianstad Freeworld is an independent early-access entertainment project developed by Miraj Ghimire. It is not affiliated with or endorsed by Kristianstad Municipality, OpenStreetMap Foundation or any transport authority. Real place names identify the setting, not sponsorship. Buildings, traffic, maps and physics may be inaccurate or fictional. Do not rely on the game for navigation, driving training, accessibility, emergency planning or real-world decisions. Live maps and hosting may be unavailable. No promise of uninterrupted operation or fitness for a particular purpose is made; nothing here limits mandatory consumer or other statutory rights.

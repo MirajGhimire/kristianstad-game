@@ -31,3 +31,7 @@
 #fpsReadout{position:absolute;right:16px;top:16px;color:#fff;background:#101b2cbb;padding:6px 10px;border-radius:6px;font:12px system-ui;pointer-events:none}#graphicsQuality{max-width:60%;background:#172536;color:#f5eadc}#audioPanel .sound-card{max-height:92vh;overflow:auto}@media(max-width:700px){#fpsReadout{top:76px;right:10px}}
 
 #credit{pointer-events:auto;background:#111b2ce6;color:#fff;padding:3px 6px;border-radius:3px;max-width:95vw}#credit a{color:inherit;text-decoration:underline} .map-privacy{display:block;color:#d4d7de;font-size:11px;line-height:1.4;margin-top:5px}
+
+#guidance{position:absolute;top:1rem;left:50%;transform:translateX(-50%);display:grid;gap:.25rem;background:#172529dd;color:white;border-radius:.45rem;padding:.4rem;pointer-events:auto} #guidance select{font:inherit;background:#203734;color:white;border:0;padding:.25rem} #remaining:empty{display:none} .sound-card{max-height:90dvh;overflow:auto}
+
+#districtFiles{font-size:.8rem;margin-top:.4rem}#districtFiles summary,#saveDistrict{cursor:pointer}#districtFiles label,#saveDistrict:not([hidden]){display:block;padding:.35rem 0}#districtFiles input{max-width:100%}
