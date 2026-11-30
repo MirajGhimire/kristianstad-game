@@ -10,7 +10,7 @@
 
 ## v0.11.0 browser regression baseline
 
-Run `npm ci`, `npm test`, `npm run build`, and `npm run test:browser` from the project root with Chrome installed. The browser check serves the production bundle on loopback, blocks external requests, and writes four screenshots and a JSON report under `test-results/baseline/`. Set `BROWSER_CHANNEL=msedge` to use an installed Edge channel. Keep the browser, GPU, viewport, drawing buffer, and quality tier consistent when comparing revisions.
+Run `npm ci`, `npm test`, `npm run build`, and `npm run test:browser` from the project root with Chrome installed. The browser check serves the production bundle on loopback, blocks external requests, and writes screenshots and a JSON report under `test-results/current/`. Set `DRIVE_FRAMES=1800` for a longer fallback-town sample. Set `BROWSER_CHANNEL=msedge` to use an installed Edge channel. Keep the browser, GPU, viewport, drawing buffer, and quality tier consistent when comparing revisions.
 
 The reference run used headless Chrome 158.0.8127.37, Node 26.13.1, Intel Arc Graphics via ANGLE D3D11, a 1920 × 1080 viewport at DPR 1, and a 1788 × 1006 drawing buffer on Balanced. The first walking session reached a rendered HUD in 5.04 s after the Start click. Later starts took 1.63–1.88 s on the same page.
 
@@ -23,4 +23,6 @@ The reference run used headless Chrome 158.0.8127.37, Node 26.13.1, Intel Arc Gr
 
 The driving sample holds forward for 600 animation-frame intervals on departure from the first parked car. Median, 95th-, and 99th-percentile intervals were 16.7, 16.8, and 16.9 ms. These are browser animation timestamps for one short fallback-town drive. Traffic choices and the visible scene can vary between runs. Resource counters describe the active renderer and do not measure process-wide GPU memory or prove leak-free teardown. The first session starts on an already loaded menu.
 
-The Node 22 pull-request workflow repeats the numerical tests, build, and browser checks and archives the captures. Its first hosted run is pending.
+A local verification run after the final texture and facade changes passed the production build, all 29 numerical tests, and browser checks for desktop and mobile input, blocked live-map fallback, district export/import, all eight material maps, and disconnected reload. The 1,800-frame drive on the same Intel Arc setup measured 16.7 ms median, 16.9 ms at p95, and 17.9 ms at p99. The four session snapshots ranged from 594 to 647 geometries and stayed at 16 textures. These renderer counters do not measure process-wide GPU memory.
+
+The Node 22 pull-request workflow repeats these checks. Node 22 could not be installed locally because outbound access to nodejs.org is unavailable. A bundled Kristianstad street extract is also pending. The map provider was unreachable from this environment, so map recovery and district import were tested with a controlled fixture. The supplied offline city remains fictional.
